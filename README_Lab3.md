@@ -21,4 +21,4 @@ This lab follows a common practice of deep learning engineers: take an existing 
 
 - `Lab3.ipynb` contains the code, plots, metrics, model comparisons, talking points and discussion.
 - `requirements.txt` lists the Python dependencies.
-- `README.md` summarizes the workflow and findings.
+- `README_Lab3.md` summarizes the workflow and findings.
