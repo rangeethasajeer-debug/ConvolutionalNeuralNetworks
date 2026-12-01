@@ -2,7 +2,7 @@
 
 Practical Lab 3 on Dogs vs Cats image classification: a custom CNN trained from scratch compared with VGG16 pre-trained on ImageNet and fine-tuned, with exploratory data analysis, callbacks, model comparison and error analysis.
 
-## Practical Lab 3: Vanilla CNN and Fine-Tuned VGG16
+## Practical Lab 3: Vanilla CNN and Fine-Tuned VGG16 for Dogs vs Cats Classification
 
 This lab follows a common practice of deep learning engineers: take an existing model that already does something similar, and fine-tune it for the task at hand. It uses a 5,000-image subset of the Kaggle Dogs vs Cats dataset to classify each photo as a cat or a dog. A custom convolutional network trained from scratch is compared with VGG16, which was pre-trained on ImageNet and adapted to this task.
 
